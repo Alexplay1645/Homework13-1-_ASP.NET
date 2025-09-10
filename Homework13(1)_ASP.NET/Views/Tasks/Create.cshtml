@@ -1,0 +1,15 @@
+﻿@model TaskManagerApp.Models.TaskNote
+
+<h2>Добавить задачу</h2>
+
+<form asp-action="Create" method="post">
+    <div class="form-group">
+        <label>Название</label>
+        <input asp-for="Title" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label>Описание</label>
+        <textarea asp-for="Description" class="form-control"></textarea>
+    </div>
+    <button type="submit" class="btn btn-success mt-2">Добавить</button>
+</form>

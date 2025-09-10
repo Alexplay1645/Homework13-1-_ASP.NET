@@ -1,0 +1,21 @@
+﻿@model IEnumerable<System.Security.Claims.Claim>
+
+<h2>Профиль пользователя</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Тип Claim</th>
+            <th>Значение</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var claim in Model)
+        {
+            <tr>
+                <td>@claim.Type</td>
+                <td>@claim.Value</td>
+            </tr>
+        }
+    </tbody>
+</table>
